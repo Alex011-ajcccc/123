@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8" />
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Nuestro primer año · 14 · 12</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +24,7 @@ body{
     radial-gradient(1200px 600px at 8% -12%, #ffe9f1 0%, transparent 60%),
     radial-gradient(900px 500px at 112% 18%, #ffe1ea 0%, transparent 55%),
     linear-gradient(180deg,var(--rose-1),#fff 38%,var(--rose-2) 100%);
-  min-height:100vh;overflow-x:hidden;
+  min-height:100vh;min-height:100dvh;overflow-x:hidden;
 }
 .hearts{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
 .heart{position:absolute;bottom:-8vh;color:var(--coral);animation-name:floatUp;animation-timing-function:linear;animation-iteration-count:infinite;will-change:transform}
@@ -38,7 +39,7 @@ h1 em{font-style:italic;color:var(--coral)}
 .nav{display:flex;gap:8px;overflow-x:auto;padding:16px 0 4px;scrollbar-width:none}
 .nav::-webkit-scrollbar{display:none}
 .nav a{flex:0 0 auto;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--rose-3);color:var(--coral-deep);text-decoration:none;font-size:.76rem;font-weight:700;letter-spacing:.03em}
-.card{background:rgba(255,255,255,.84);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:24px 20px;box-shadow:var(--shadow);margin:20px 0;scroll-margin-top:14px}
+.card{background:rgba(255,255,255,.84);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:24px 20px;box-shadow:var(--shadow);margin:20px 0;scroll-margin-top:14px}
 h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px;letter-spacing:-.01em}
 .note{margin:0 0 16px;font-size:.86rem;line-height:1.55;color:var(--ink-soft)}
 .counter{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0 14px}
@@ -106,6 +107,18 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
 .vale.done{border-style:solid;border-color:#3fbf7f;background:#f3fdf8}
 .vale.done p{text-decoration:line-through;color:var(--ink-soft)}
 .vale.done button{background:#3fbf7f;border-color:#3fbf7f;color:#fff}
+.rsns{display:grid;gap:10px}
+.rsns:not(:empty){margin-top:12px}
+.rsn{padding:14px 15px;border-radius:14px;background:#fff;border:1px solid var(--rose-3);display:flex;flex-direction:column;gap:10px;animation:pop .3s ease}
+.rsn p{margin:0;font-size:.92rem;line-height:1.45}
+.rsn.mem p{font-family:"Caveat",cursive;font-size:1.28rem;line-height:1.35;color:#5a3346}
+.rsn textarea{width:100%;min-height:58px;resize:vertical;padding:10px 12px;border-radius:12px;border:1.5px dashed var(--rose-3);background:#fffafc;font-family:inherit;font-size:.86rem;line-height:1.4;color:var(--ink)}
+.rsn textarea::placeholder{color:#b990a3}
+.rsn textarea:focus{outline:none;border-color:var(--coral);border-style:solid;box-shadow:0 0 0 4px rgba(255,95,126,.14)}
+.plan,.comodin,.vale,.rsn{position:relative}
+.plan p,.comodin p,.vale p,.rsn p{padding-right:26px}
+.wrap .rm.rm{position:absolute;top:8px;right:8px;width:24px;height:24px;padding:0;margin:0;border-radius:50%;border:1px solid var(--rose-3);background:#fff;color:var(--coral-deep);font-family:inherit;font-size:.95rem;font-weight:700;line-height:1;cursor:pointer;align-self:auto;letter-spacing:0;display:grid;place-items:center;opacity:.75}
+.wrap .rm.rm:hover{opacity:1;border-color:var(--coral)}
 .flash{animation:flash 1.3s ease !important}
 @keyframes flash{0%,100%{box-shadow:0 0 0 0 rgba(255,95,126,0)}25%{box-shadow:0 0 0 5px rgba(255,95,126,.35)}}
 @keyframes pop{0%{opacity:0;transform:translateY(-6px) scale(.98)}100%{opacity:1;transform:none}}
@@ -117,9 +130,9 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
 .rain{position:fixed;inset:0;pointer-events:none;z-index:70;overflow:hidden}
 .rain-heart{position:absolute;top:-8vh;color:var(--coral);animation-name:fall;animation-timing-function:linear;animation-fill-mode:forwards}
 @keyframes fall{0%{transform:translateY(0) rotate(0);opacity:1}100%{transform:translateY(115vh) rotate(220deg);opacity:.15}}
-.overlay{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:18px;background:rgba(72,38,58,.42);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .3s}
-.overlay.open{opacity:1;pointer-events:auto}
-.letter{position:relative;width:100%;max-width:430px;max-height:82vh;overflow-y:auto;background:linear-gradient(#fffdfd,#fff5f9);border-radius:22px;padding:26px 22px 30px;border:1px solid #fff;box-shadow:0 34px 60px -22px rgba(72,38,58,.65);transform:translateY(26px) scale(.96);transition:transform .38s cubic-bezier(.2,.9,.3,1.35)}
+.overlay{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:18px;background:rgba(72,38,58,.42);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility .3s}
+.overlay.open{opacity:1;visibility:visible;pointer-events:auto}
+.letter{position:relative;width:100%;max-width:430px;max-height:82vh;max-height:82dvh;overflow-y:auto;background:linear-gradient(#fffdfd,#fff5f9);border-radius:22px;padding:26px 22px 30px;border:1px solid #fff;box-shadow:0 34px 60px -22px rgba(72,38,58,.65);transform:translateY(26px) scale(.96);transition:transform .38s cubic-bezier(.2,.9,.3,1.35)}
 .overlay.open .letter{transform:none}
 .letter-title{font-family:"Fraunces",serif;font-style:italic;font-size:1.6rem;margin:6px 0 14px;color:var(--coral-deep)}
 .letter-body p{font-family:"Caveat",cursive;font-size:1.36rem;line-height:1.5;margin:0 0 14px;color:#5a3346}
@@ -137,7 +150,7 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
 .pass .ok{background:linear-gradient(135deg,var(--coral),var(--coral-deep));color:#fff}
 .pass .no{background:#fff;border:1.5px solid var(--rose-3);color:var(--coral-deep)}
 .pass .err{font-size:.76rem;font-weight:700;color:var(--coral-deep);min-height:1.2em;margin:9px 0 0}
-@media (prefers-reduced-motion:reduce){.heart,.rain-heart{animation-duration:.001s !important}}
+@media (prefers-reduced-motion:reduce){.heart{animation:none !important}.rain-heart{animation-duration:.001s !important}}
 </style>
 </head>
 <body>
@@ -203,25 +216,33 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
 
   <section class="card" id="razones">
     <h2>Te quiero porque…</h2>
-    <p class="note">Pulsa y te digo una razón de verdad. Hay 72, sin repetir hasta agotarlas.</p>
-    <p class="quote" id="reasonOut">Te quiero porque eres única.</p>
-    <button class="btn small" id="reasonBtn" type="button">Otra razón ♥</button>
-    <p class="meta" id="reasonMeta" style="display:block">1 de 72</p>
+    <p class="note">Escribe una razón por la que crees que te quiero (con una parte basta). Si coincide con una de las mías, se suma a tu lista y puedes dejarme un comentario debajo.</p>
+    <form class="finder" id="razonesForm">
+      <input id="razonesInput" type="text" placeholder="Escribe una razón…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+      <button type="submit">Comprobar</button>
+    </form>
+    <p class="msg" id="razonesMsg"></p>
+    <div class="rsns" id="razonesList"></div>
+    <p class="meta" id="razonesMeta"></p>
   </section>
 
   <section class="card" id="recuerdos">
     <h2>¿Recuerdas cuando…?</h2>
-    <p class="note">Nuestras cosas. Pulsa y te traigo una al azar.</p>
-    <p class="memory" id="memoryOut"></p>
-    <button class="btn ghost small" id="memoryBtn" type="button">Tráeme un recuerdo</button>
-    <p class="meta" id="memoryMeta"></p>
+    <p class="note">Escribe un recuerdo nuestro (con una parte basta). Si coincide con uno de los míos, se suma a tu lista y puedes comentarlo.</p>
+    <form class="finder" id="recuerdosForm">
+      <input id="recuerdosInput" type="text" placeholder="Escribe un recuerdo…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
+      <button type="submit">Comprobar</button>
+    </form>
+    <p class="msg" id="recuerdosMsg"></p>
+    <div class="rsns" id="recuerdosList"></div>
+    <p class="meta" id="recuerdosMeta"></p>
   </section>
 
   <section class="card" id="sec-planes">
     <h2>Planes pendientes</h2>
     <p class="note">Escribe el plan y pulsa <strong>Comprobar</strong>. Si coincide, aparece aquí y lo marcas como hecho con un toque. Para deshacerlo sí te pedirá la contraseña.</p>
     <form class="finder" id="planesForm">
-      <input id="planesInput" type="text" placeholder="Escribe un plan…" autocomplete="off" autocapitalize="sentences" />
+      <input id="planesInput" type="text" placeholder="Escribe un plan…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
       <button type="submit">Comprobar</button>
     </form>
     <p class="msg" id="planesMsg"></p>
@@ -233,7 +254,7 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
     <h2>Comodines</h2>
     <p class="note">Escribe el comodín y pulsa <strong>Comprobar</strong>. Solo aparece si coincide. Lo gastas con un toque; para deshacerlo, contraseña.</p>
     <form class="finder" id="comodinesForm">
-      <input id="comodinesInput" type="text" placeholder="Escribe un comodín…" autocomplete="off" autocapitalize="sentences" />
+      <input id="comodinesInput" type="text" placeholder="Escribe un comodín…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
       <button type="submit">Comprobar</button>
     </form>
     <p class="msg" id="comodinesMsg"></p>
@@ -245,7 +266,7 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
     <h2>Vales para canjear</h2>
     <p class="note">Escribe el vale y pulsa <strong>Comprobar</strong>. No hace falta poner "vale por", con una parte basta. Le das a <strong>Canjear</strong> y listo; para deshacerlo, contraseña.</p>
     <form class="finder" id="valesForm">
-      <input id="valesInput" type="text" placeholder="Escribe un vale…" autocomplete="off" autocapitalize="sentences" />
+      <input id="valesInput" type="text" placeholder="Escribe un vale…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" />
       <button type="submit">Comprobar</button>
     </form>
     <p class="msg" id="valesMsg"></p>
@@ -289,7 +310,7 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
   <div class="pass">
     <h3 id="passTitle">Contraseña</h3>
     <p id="passText">Escribe la contraseña para deshacer.</p>
-    <input id="passInput" type="password" inputmode="numeric" autocomplete="off" placeholder="••••" />
+    <input id="passInput" type="password" inputmode="text" autocomplete="off" placeholder="••••" />
     <p class="err" id="passErr"></p>
     <div class="row">
       <button class="no" id="passCancel" type="button">Cancelar</button>
@@ -302,6 +323,20 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
 (function(){
   "use strict";
   var PASSWORD = "wasona";
+
+  /* ---------- avisos en directo (ntfy.sh) ----------
+     Instala la app ntfy en tu móvil y suscríbete a este canal: */
+  var NTFY_TOPIC = "aniv-05aad101c45cfbde97b86327";
+  var SEND_COMMENT_TEXT = true;   /* false = solo avisa de que ha comentado, sin el texto */
+  var NOTIFY_ON = !!NTFY_TOPIC && location.protocol !== "file:" && !/^(localhost|127\.0\.0\.1|)$/.test(location.hostname);
+  function notify(title, msg){
+    if(!NOTIFY_ON) return;
+    try{
+      fetch("https://ntfy.sh/", {method:"POST", mode:"no-cors", keepalive:true,
+        body: JSON.stringify({topic:NTFY_TOPIC, title:title, message:msg || title, tags:["heart"]})
+      }).catch(function(){});
+    }catch(e){}
+  }
 
   var START = new Date(2025,11,14,0,0,0);
   var ANNIV = new Date(2026,11,14,0,0,0);
@@ -337,11 +372,14 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
   tick(); setInterval(tick,1000);
 
   var badge = document.getElementById("annivBadge");
+  function paintBadge(){
   var t0 = new Date(); t0.setHours(0,0,0,0);
   var dl = Math.round((ANNIV - t0)/86400000);
   if(dl > 0){ badge.textContent = "♥ Faltan " + dl + (dl===1 ? " día" : " días") + " para nuestro primer año"; }
   else if(dl === 0){ badge.textContent = "♥ ¡Hoy cumplimos 1 año juntos!"; }
   else { badge.textContent = "♥ Ya pasamos el año y seguimos aquí"; }
+  }
+  paintBadge(); setInterval(paintBadge, 60000);
 
   function shuffle(a){
     for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; }
@@ -358,6 +396,26 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
       .normalize("NFD").replace(/[\u0300-\u036f]/g,"")
       .replace(/[¿?¡!.,;:()«»"'\u20ac]/g," ")
       .replace(/\s+/g," ").trim();
+  }
+
+  /* ---------- búsqueda tolerante a faltas ---------- */
+  function loose(s){
+    return norm(s).replace(/(.)\1+/g,"$1").replace(/\s/g,"");
+  }
+  /* distancia mínima de q a cualquier trozo de t (Sellers) */
+  function approx(q, t){
+    var m = q.length, n = t.length, prev = [], cur = [], j, i, best = m;
+    for(i=0;i<=m;i++) prev[i] = i;
+    for(j=1;j<=n;j++){
+      cur[0] = 0;
+      for(i=1;i<=m;i++){
+        var c = (q.charAt(i-1) === t.charAt(j-1)) ? 0 : 1;
+        cur[i] = Math.min(prev[i-1]+c, prev[i]+1, cur[i-1]+1);
+      }
+      if(cur[m] < best) best = cur[m];
+      var tmp = prev; prev = cur; cur = tmp;
+    }
+    return best;
   }
 
   /* ---------- puerta de contraseña (solo para deshacer) ---------- */
@@ -406,64 +464,43 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
     if(e.key === "Escape" && passOverlay.classList.contains("open")) closePass();
   });
 
-  var reasons = ["eres única","eres preciosa","eres especial","me haces sentir único","me siento a gusto a tu lado","eres graciosa","muestras cómo eres con total sinceridad","me dejas ser yo mismo","me escuchas","me mimas","me cuidas","haces que sea la persona más feliz del mundo","tienes mi humor, menos mis chistes de mierda (bueno, en verdad soy un genio)","tienes mis gustos musicales, menos el freestyle","me haces sentir cómodo","tienes un buen corazón","tienes una empatía brutal","reconoces tus errores y los adaptas a la relación","te preocupas por mí","demuestras más de lo que hablas","eres sincera","sin ti no sé qué haría","sé que podemos tener una relación increíble","eres inteligente","quiero un futuro contigo","juntos nos haremos mejores","cuando estoy contigo se me pasan todos los problemas","me miras de una forma que me vuelve loco","tienes la sonrisa más bonita del mundo","me apoyas en todas mis locuras e impulsos","contigo hasta el plan más tonto es un planazo","me das paz cuando tengo la cabeza a mil","eres súper detallista y te acuerdas de todo","me haces reír incluso cuando estoy enfadado","confío en ti con los ojos cerrados","siempre sabes qué decirme cuando tengo un mal día","me encanta pasar horas hablando contigo sin aburrirnos nunca","eres fuerte y luchas por lo que quieres","tus abrazos me reinician la vida entera","me encanta cómo te picas y luego te ríes","eres mi lugar seguro","me haces querer ser mejor persona cada día","contigo el tiempo pasa volando","eres auténtica y no finges nada","me encanta despertarme y dormirme pensando en ti","me entiendes solo con mirarme","haces que lo difícil parezca fácil (a veces lo difícil es enfadarse por una mosquita, ehhh)","eres mi mejor amiga y mi novia a la vez","simplemente eres tú, y no te cambiaría por nada","me encanta cómo te brillan los ojos cuando hablas de algo que te gusta","me aguantas mis días tontos con toda la paciencia del mundo","contigo no me da vergüenza absolutamente nada","me encanta la conexión que tenemos sin necesidad de hablar","siempre sacas tiempo para mí por muy liada que estés","me encanta tu voz, sobre todo cuando tienes sueño","eres valiente y te atreves con todo (aunque te dé un poco de miedo al principio)","me haces sentir el chico con más suerte del mundo","celebras mis logros como si fueran tuyos","cuando me das la mano siento que todo va a ir bien","eres súper natural y no te importa hacer el tonto conmigo","me encanta cómo me miras cuando crees que no me doy cuenta","eres leal y siempre estás ahí cuando más te necesito","tienes una forma de ver la vida que me encanta","me das ganas de comerme el mundo cada vez que estoy contigo","sabes perfectamente cómo calmarme cuando me rayo","me encanta compartir mis secretos y mis cosas contigo","eres capaz de alegrarme un día entero con un solo mensaje","me encanta tu olor y cómo se queda en mi ropa","nunca me juzgas por lo que pienso o siento","me encanta ir contigo a cualquier lado, aunque sea a comprar el pan","cada día descubro algo nuevo de ti que me gusta todavía más","desde que llegaste a mi vida todo tiene mucho más sentido"];
+  var reasons = ["eres unica", "eres Preciosa", "eres Especial", "me haces sentir unico", "me siento agusto a tu lado", "eres graciosa", "muestras como eres con sinceridad", "me dejas ser yo mismo", "me escuchas", "me mimas", "me cuidas", "haces que sea la persona mas feliz del mundo", "tienes mi humor menos mis chistes de mierdaa jejeje naa en vdd soy un genio", "tienes mis gustos musicales menos freestayle jejeje", "me haces sentir comodo", "tienes un buen corazon", "tienes una empatia brutal", "reconoces tus errores y los intentas adaptar a la relacion", "te preocupas por mi", "demustras mas que hablas", "eres sincera", "sin ti no se que haria", "se que podemos llegar a tener una relacion increible", "eres inteligente", "quiero un futuro con tigo", "juntos nos aremos mejores", "cuando estoy contigo se me pasan todos los problemas", "me miras de una forma que me vuelve loco", "tienes la sonrisa más bonita del mundo", "me apoyas en todas mis locuras e impulsos", "contigo hasta el plan más tonto es un planazo", "me das paz cuando tengo la cabeza a mil", "eres súper detallista y te acuerdas de todo", "me haces reír incluso cuando estoy enfadado", "confío en ti con los ojos cerrados", "siempre sabes qué decirme cuando tengo un mal día", "me encanta pasar horas hablando contigo sin aburrirnos nunca", "eres fuerte y luchas por lo que quieres", "tus abrazos me reinician la vida entera", "me encanta cómo te picas y luego te ríes", "eres mi lugar seguro", "me haces querer ser mejor persona cada día", "contigo el tiempo pasa volando", "eres auténtica y no intentas fingir nada", "me encanta despertarme o dormirme pensando en ti", "me entiendes solo con mirarme", "haces que lo difícil parezca fácil (aveces lo dificil es enfadarse por una mosquita ehhh jejejejeje)", "eres mi mejor amiga y mi novia a la vez", "simplemente eres tú, y no te cambiaría por nada", "me encanta cómo te brillan los ojos cuando hablas de algo que te gusta", "me aguantas mis días tontos con toda la paciencia del mundo", "contigo no me da vergüenza absolutamente nada", "me encanta la conexión que tenemos sin necesidad de hablar", "siempre sacas tiempo para mí por muy liada que estés", "me encanta tu voz, sobre todo cuando tienes sueño", "eres valiente y te atreves con todo (aunque te dé un poco de miedo al principio)", "me haces sentir el chico con más suerte del mundo", "celebras mis logros como si fueran tuyos", "cuando me das la mano siento que todo va a ir bien", "eres súper natural y no te importa hacer el tonto conmigo", "me encanta cómo me miras cuando crees que no me doy cuenta", "eres leal y siempre estás ahí cuando más te necesito", "tienes una forma de ver la vida que me encanta", "me das ganas de comerme el mundo cada vez que estoy contigo", "sabes perfectamente cómo calmarme cuando me rayo", "me encanta compartir mis secretos y mis cosas contigo", "eres capaz de alegrarme un día entero con un solo mensaje", "me encanta tu olor y cómo se queda en mi ropa", "nunca me juzgas por lo que pienso o siento", "me encanta ir contigo a cualquier lado, aunque sea a comprar el pan", "cada día descubro algo nuevo de ti que me gusta todavía más", "desde que llegaste a mi vida todo tiene mucho más sentido", "contigo cualquier día normal se convierte en mi favorito", "me haces sentir que puedo contar contigo para todo", "cada vez que me abrazas siento que estoy en casa"];
 
-  var poolR = shuffle(reasons.slice()), idxR = 0;
-  var reasonOut = document.getElementById("reasonOut");
-  var reasonMeta = document.getElementById("reasonMeta");
-  document.getElementById("reasonBtn").addEventListener("click", function(){
-    if(idxR >= poolR.length){ poolR = shuffle(reasons.slice()); idxR = 0; }
-    reasonOut.style.opacity = 0;
-    setTimeout(function(){
-      reasonOut.textContent = "Te quiero porque " + poolR[idxR] + ".";
-      reasonOut.style.opacity = 1;
-      idxR++;
-      reasonMeta.textContent = idxR + " de " + reasons.length;
-    }, 150);
-  });
-  reasonMeta.textContent = "1 de " + reasons.length;
+  var memories = ["Recuerdas cuando te toque el culo con permiso por primera vez y estaba tu madre atras jejeje mirando y nos hizo un ruidito", "Recuerdas cuando veiamos la isla de las tentaciones en tu habitacion y nos contabamos cosas", "Recuerdas cuando nos quedamos mirando sin decir nada y nos entró la risa floja a los dos por primera vez", "Recuerdas cuando entre en tu casa el 14 de diciempre y te pedi que si querias ser mi novia y que si querias pasar toda la vida con migo", "Recuerdas cuando estabamos muy mal pero nos sinceramos por primera vez de verdad tipo mucho y sono esa cancion la nuestra", "Recuerdas esa llamada que nos quedamos dormidos y me despertaste para ir al instituto jajaja", "Recuerdas cuando haciamos esas llamadas de 4 hora o asi que no parabamos de hablar de cosas nuestras", "Recuerdas ese dia en hallowin que fue super divertido que al final te quedaste a dormir a mi casita", "Recuerdas la primera vez que dormimos juntos", "Recuerdas la primera vez que viniste a mi casa que vimos la perli de culpa mia no la vimos entera creo", "Recuerdas cuando nos vimos todas las pelis de destino final que divertidooo", "Recuerdas que me aficione dos dias a dibujar jajajaj esque me dan impulsos sabes", "Recuerdas nuestro primer beso buaaa fue viendo una peli que en vdd la veia tu hermana era la de k pop", "Recuerdas ese dia de noche en el bruc que estabamos ahi juntitos en un banco que teniamos frio", "Recuerdas bueno no hace tanto desde que lo escribo pero cuando estabamos en girona en el campo ese raro con con tractores y mucho frio un sabado 5/12/2026", "Recuerdas cuando te di el primer abrazo", "Recuerdas cuando te daba besitos en el cuello bueno piquitos jejeje siempre lo dices y no me acuerdo que mal", "Te acuerdas esas noches que tirabamos factos", "Recuerda que eres el amor de mi vida que te amo mas que a nada en el mudo y no quiero perderte en la vida te amo vida", "Recuerda que eres mi vida que te amo mas que a nada en el mudo y no quiero perderte en la vida te amo vida", "Recuerda, para que parder tanto por tan poco", "Recuerda que eres el amor de mi vida que te amo mas que a nada en el mudo y no quiero perderte en la vida te amo vida", "Recuerda que eres el amor de mi vida que te amo mas que a nada en el mudo y no quiero perderte en la vida te amo vida", "Rescuerdas cuando conocia tu padre por primera vez", "Recuerdas cuando conoci a tu tio por primera vez", "Recuerdas en el rec por primera vez con el anas", "Recuerdas cuando jugamos con tu tio, tu, tu hermana isis, tu padre y yo al netflix ese raro de dibujar que bien me lo pase", "Recuerdas ese dia que lo pasamos tan masl que me paso eso en la mano", "Recuerda que esto es para que te lo leas pekeee mandame un mensage diciendo me he leido esa notita de edvertencia plissss te amoooo", "Recuerdas cuando estubimos en la playa con tu madre", "Recuerdas cuanto fuimos a la playa y te ayude a ir a la sugunda boya jejeje estabas cagadita", "Recuerdas cuando estubimos en la playa de cunit y hicimos fotitos buaaa que guay tio", "Recuerdas cuando mi yaya nos dijo que cunit es como nuestra casa puesss hay que irrrrr plisss", "Recuerdas cuando viniste a verme el primer parttido buaaa mosmos mal que tu vesss que juego soloo jajajaj", "Recuerdas ese dia que fuiste a buscar al conejito el (ERENNN)", "Recuerdas ese dia que me preparaste un piknic con pankekas azules (estaban rikisimassss)", "Recuerdas cuando hacias esos panes de leche esque no me acuerdo de como se llama", "Recuerdas cuando el jordi nos traia esos postres de queso o coulans del cal noio", "Recuerdas cuando comiamos suhi todos jutos en la mesa de tu casa", "Recuerdas cuando en tu cumple en el kumi estabamos cojidos de los pies debajo de la mesa (el denis no se entere de nada jajajaja)", "Recuerdas cuando estabamos en el teniss y mis papas en el padel por la noche", "Recuerdas cuando quedabamos sin saber que eramos uno para el otro", "Recuerdas cuando estabamos mal llorabamos juntos y la manera de lo que lo solucionabamos", "Recuerdas cuando estubiste por primera vez con mi toda mi familia en el cumple de mi abu", "Recuerdas las tardes que nos pasamos viendo vídeos o TikToks tirados sin hacer nada", "Recuerdas cuando nos despedíamos pero siempre acabábamos quedándonos diez minutos más hablando", "Recuerdas cuando nos picábamos por cualquier tontería y a los dos minutos estábamos abrazados", "Recuerdas nuestras primeras conversaciones cuando empezábamos a conocernos y nos daba vergüenza todo", "Recuerdas cuando nos quedamos hablando hasta las mil de la madrugada sin darnos cuenta de la hora", "Recuerdas la primera vez que te dejé mi sudadera", "Recuerdas cuando nos reímos tanto que nos dolía hasta la barriga", "Recuerdas la primera vez que salimos a dar una vuelta solos sin ningún plan pensado", "Recuerdas cuando me contaste tus cosas más personales ( te lo juro que casi lloro porque sentí que confiabas de verdad en mi cosa que casi nadie hace de verdad)", "Recuerdas cuando nos hicimos nuestras primeras fotos juntos y no sabíamos cómo posar", "Recuerdas cada vez que nos vemos después de llevar unos días sin vernos y parece que ha pasado un mes", "Recuerdas el día en que me di cuenta de que estaba completamente pillado por ti llore muchooooo", "Recuerdas nuestros primeros mensajes y nos quedábamos esperando a ver qué ponía el otro", "Recuerdas cuando nos picábamos por ver quién quería más a quién (aun lo hacemos)", "Recuerdas cuando escuchamos nuestra canción juntos (ahi sentí que todo encajaba tu tenias que ser mia toda la vida no habia remedio)", "Recuerdas la primera vez que me cogiste del brazo o de la mano por la calle (fuen en igu jejeje me acuerdo)", "Recuerdas cuando te fui a buscar para ver a mi familia por primera vez", "Recuerdas cuando intentábamos ponernos serios pero con solo mirarnos nos entraba la risa floja en tu casita", "Recuerdas cuando me miraste de esa forma tuya que me pone nervioso hasta hoy", "Recuerdas cuando pensamos la primera vez en nuestro futuro y planeamos cosas que queríamos hacer juntos cuando seamos mayores mas o menos", "Recuerdas cuando me apoyaste en un momento en el que yo estaba rayado y to me ayudaste en todo momento", "Recuerdas cuando empacamos a inventarnos apodos o palabras raras que solo usamos entre nosotros y solo nosotros entendemos"];
 
-  var memories = ["te toqué el culo con permiso por primera vez y estaba tu madre detrás mirando, y nos hizo un ruidito","vimos a Marcos y a Martina en la cocina dándose besos, jajaja, bueno, no digo nada más","veíamos La isla de las tentaciones en tu habitación y nos contábamos cosas","estábamos muy mal pero nos sinceramos de verdad por primera vez y sonó esa canción, la nuestra","esa llamada en la que nos quedamos dormidos y me despertaste para ir al instituto, jajaja","esas llamadas de cuatro horas en las que no parábamos de hablar de lo nuestro","ese día de Halloween que fue súper divertido y al final te quedaste a dormir en mi casa","la primera vez que dormimos juntos","la primera vez que viniste a mi casa, que vimos la peli (culpa mía, creo que ni la terminamos)","cuando nos vimos todas las pelis de Destino Final, qué divertido","que me aficioné dos días a dibujar, jajaja, es que me dan impulsos, ¿sabes?","nuestro primer beso, buah, fue viendo una peli que en verdad la veía tu hermana, la de k-pop","esa noche en El Bruc, juntitos en un banco con frío","en Girona, en el campo ese raro con tractores y un frío que pelaba","cuando te di el primer abrazo","cuando te daba besitos en el cuello, bueno, piquitos, jajaja, siempre lo dices y no me acuerdo, qué mal","esas noches que tirábamos factos","cuando conocí a tu padre por primera vez","cuando conocí a tu tío por primera vez","la primera vez en el Rec con el Anas","cuando jugamos con tu tío, tú, tu hermana Isis, tu padre y yo a ese juego raro de dibujar de Netflix, qué bien me lo pasé","ese día que lo pasamos tan mal y me pasó eso en la mano","cuando estuvimos en la playa con tu madre","cuando fuimos a la playa y te ayudé a llegar a la segunda boya, jajaja, estabas cagadita","cuando estuvimos en la playa de Cunit e hicimos fotitos, buah, qué guay","cuando mi yaya nos dijo que Cunit es como nuestra casa, pues hay que ir, plis","cuando viniste a verme el primer partido, buah, qué malo que voy, tú ves que juego solo, jajaja","ese día que fuiste a buscar al conejito, el Eren","ese día que me preparaste un pícnic con panqueques azules (estaban riquísimos)","cuando hacías esos panes de leche, que no me acuerdo de cómo se llaman","cuando el Jordi nos traía esos postres de queso o coulants del Can Noio","cuando comíamos sushi todos juntos en la mesa de tu casa","en tu cumple, en el Kumi, estábamos cogidos de los pies debajo de la mesa (el Denis no se enteró de nada, jajaja)","cuando estábamos en el tenis y mis papás en el pádel por la noche","cuando quedábamos sin saber qué éramos el uno para el otro","cuando estábamos mal, llorábamos juntos y buscábamos la manera de arreglarlo","cuando estuviste por primera vez con toda mi familia en el cumple de mi abu","las tardes que nos pasamos viendo vídeos o TikToks tirados sin hacer nada","cuando nos despedíamos pero siempre acabábamos quedándonos diez minutos más hablando","cuando nos picábamos por cualquier tontería y a los dos minutos estábamos abrazados","nuestras primeras conversaciones, cuando empezábamos a conocernos y nos daba vergüenza todo","cuando nos quedamos hablando hasta las mil sin darnos cuenta de la hora","la primera vez que te dejé mi sudadera","cuando nos reímos tanto que nos dolía hasta la barriga","la primera vez que salimos a dar una vuelta solos, sin ningún plan","cuando me contaste tus cosas más personales (te lo juro que casi lloro, porque sentí que confiabas de verdad en mí, y eso casi nadie lo hace)","cuando nos hicimos nuestras primeras fotos juntos y no sabíamos ni cómo posar","cada vez que nos vemos después de unos días y parece que ha pasado un mes","el día que me di cuenta de que estaba completamente pillado por ti, lloré muchísimo","nuestros primeros mensajes, esperando a ver qué ponía el otro","cuando nos picábamos por ver quién quería más a quién (aún lo hacemos)","cuando escuchamos nuestra canción juntos (ahí sentí que todo encajaba, que tenías que ser mía toda la vida, no había remedio)","la primera vez que me cogiste del brazo por la calle (fue en Igu, me acuerdo)","la primera vez que fui a buscarte para ver a mi familia","cuando veíamos el amanecer después de quedarnos hablando","cuando me mandabas audios de tres minutos y yo los escuchaba dos veces"];
 
-  var poolM = shuffle(memories.slice()), idxM = 0;
-  var memoryOut = document.getElementById("memoryOut");
-  var memoryMeta = document.getElementById("memoryMeta");
-  function showMemory(){
-    if(idxM >= poolM.length){ poolM = shuffle(memories.slice()); idxM = 0; }
-    memoryOut.style.opacity = 0;
-    setTimeout(function(){
-      memoryOut.textContent = "¿Recuerdas cuando " + poolM[idxM] + "?";
-      memoryOut.style.opacity = 1;
-      idxM++;
-      memoryMeta.textContent = idxM + " de " + memories.length;
-    }, 150);
-  }
-  document.getElementById("memoryBtn").addEventListener("click", showMemory);
-  showMemory();
+  var plans = ["Ir a comprar un outfit maching", "Ir a pasar el día a un parque de atracciones o feria o fm", "Hacer una cata a ciegas de refrescos, chocolates o chuches para adivinar cuál es cuál", "Ir a ver un partido o evento deportivo juntos comiendo pipas", "Montar un cine al aire libre en el coche o en una terraza con el portátil, mantas y algo de picar", "Classico, ver un amanecer juntos", "Ir a sant jeroni", "piknic al aire libre", "Pasear por barcelona", "Ir a cenar a un restaurante", "Pasear sin sentido y descubrir calles o tiendas nuevas…", "Ir a un mirador a ver el atardecer", "Ir a la playa, al río o a un lago a pasar la tarde", "Ir a un mercadillo o rastro de segunda mano", "Hacer una cápsula del tiempo con notas y fotos para abrirla en un año", "Ver una saga de películas o una serie entera", "Cocinar pizza casera desde cero eligiendo ingredientes raros", "Hacer repostería", "Noche de videojuegos", "Hacer un reto de dibujo", "Noche de juegos de mesa", "Crear una playlist de los dos para distintas ocasiones", "Leer un libro en voz alta entre los dos", "Ir a jugar a los bolos", "Echar una partida de minigolf", "Hacer un escape room", "Alquilar una barca de remos en un parque", "Ir a un rocódromo", "Ir a karts", "Probar un deporte nuevo juntos", "Ir a una biblioteca y elegirnos un libro uno al otro", "Ir a un concierto gratuito (o no jejeje) o fiesta", "Ir a un planetario o centro de ciencia", "Tenemos 10 € cada uno para organizar la mejor tarde posible", "Uno elige dónde comer y el otro qué hacer después sin decirlo antes", "Preparar cada uno preguntas sobre vuestros gustos, películas o recuerdos y ver quién acierta más", "Hacer un collage con revistas viejas sobre vuestros sueños o metas", "Hacer retratos estilo caricatura o cómic el uno del otro", "Decorar una funda transparente del móvil con pegatinas o dibujos", "Hacer velas caseras o jabones artesanales", "Hacer un concurso de aviones de papel y ver cuál vuela más lejos", "Hacer un reto de cocina con solo 5 ingredientes elegidos al azar", "Preparar crepes o gofres caseros con distintos toppings", "Preparar tacos o fajitas", "Hacer sushi", "Tomar chocolate con churros en un restaurante", "Pasear viendo las luces de Navidad de la ciudad cualquier año", "Tarde de manta, lluvia y películas", "Ir a una piscina municipal o natural a pasar el día", "Hacer polos o granizados caseros de frutas", "Ver el amanecer después de quedar muy temprano", "Hacer un tier list (ranking) de vuestras películas, canciones o comidas favoritas", "Jugar a Adivina la canción poniendo solo los primeros 3 segundos", "Ver videos de intenta no reirte", "Escuchar un álbum entero de música de principio a fin tumbados sin mirar el móvil", "Escribir una carta el uno al otro para leerla en el próximo aniversario o cumpleaños", "Darnos 30 minutos en un centro comercial o parque para hacer fotos a 5 cosas específicas nuestras", "Hacer la mejor foto posible que podamos", "Acercaros a un mirador cerca del aeropuerto para ver los aviones", "Hacer geocaching", "Hacer una presentación graciosa sobre un tema absurdo", "Hacer una presentación sobre nuestra relacion", "Ver documentales cortos sobre naturaleza, espacio o misterios sin resolver con palomitas como en mi casaaaa", "Escribir juntos la letra de una canción o un rap (inventada ehhh)", "Ir con el adam i la martina a jugar a bolos o algo asi", "Aprender malabares juntos donde queramos no hace falta que sea en nuestra casita", "Planear nuestro futuro tipo que querriamos hacer o conseguir", "Elegir 10 pelis que ninguno haya visto e ir tachándolas", "Quedar en un sitio cómodo y dejar que surja lo que nos apetezca en el momento", "Hacer experimentos caseros", "Sentaros en un banco a charlar sin prisa con comiditaa", "Buscar el objeto más inútil pero gracioso por menos de 2 €", "Crear un abecedario", "Ir a ver un paisaje", "Ir a sacar al perro a algun sitio bonito o ir lejos"];
 
-  var plans = ["Ir a comprar un outfit matching","Ver un amanecer juntos","Ir a Sant Jeroni","Pícnic al aire libre","Pasear por Barcelona","Ir a cenar a un restaurante","Pasear sin sentido y descubrir calles o tiendas nuevas","Ir a un mirador a ver el atardecer","Ir a la playa, al río o a un lago a pasar la tarde","Ir a un mercadillo o rastro de segunda mano","Hacer una cápsula del tiempo con notas y fotos para abrirla en un año","Ver una saga de películas o una serie entera","Cocinar pizza casera desde cero eligiendo ingredientes raros","Hacer repostería","Noche de videojuegos","Hacer un reto de dibujo","Noche de juegos de mesa","Crear una playlist de los dos para distintas ocasiones","Leer un libro en voz alta entre los dos","Ir a jugar a los bolos","Echar una partida de minigolf","Hacer un escape room","Alquilar una barca de remos en un parque","Ir a un rocódromo","Ir a karts","Probar un deporte nuevo juntos","Ir a una biblioteca y elegirnos un libro el uno al otro","Ir a un concierto gratuito (o no, jejeje) o a una fiesta","Ir a un planetario o centro de ciencia","Tener 10 € cada uno para organizar la mejor tarde posible","Uno elige dónde comer y el otro qué hacer después, sin decirlo antes","Preparar preguntas sobre gustos, pelis o recuerdos y ver quién acierta más","Hacer un collage con revistas viejas sobre nuestros sueños","Hacer retratos estilo caricatura o cómic el uno del otro","Decorar una funda transparente del móvil con pegatinas o dibujos","Hacer velas caseras o jabones artesanales","Hacer un concurso de aviones de papel y ver cuál vuela más lejos","Hacer un reto de cocina con solo 5 ingredientes al azar","Preparar crepes o gofres con distintos toppings","Preparar tacos o fajitas","Hacer sushi","Tomar chocolate con churros en un restaurante","Pasear viendo las luces de Navidad de la ciudad","Tarde de manta, lluvia y películas","Ir a una piscina municipal o natural a pasar el día","Hacer polos o granizados caseros de frutas","Ver el amanecer después de quedar muy temprano","Hacer un tier list de nuestras pelis, canciones o comidas favoritas","Jugar a adivina la canción con solo los primeros 3 segundos","Ver vídeos de intenta no reírte","Escuchar un álbum entero tumbados, sin mirar el móvil","Escribirnos una carta para leerla en el próximo aniversario o cumpleaños","Darnos 30 minutos en un centro comercial o parque para hacer fotos a 5 cosas nuestras","Hacer la mejor foto posible que podamos","Ir a un mirador cerca del aeropuerto a ver los aviones","Hacer geocaching","Hacer una presentación graciosa sobre un tema absurdo","Hacer una presentación sobre nuestra relación","Ver documentales cortos con palomitas como en mi casa","Escribir juntos la letra de una canción o un rap inventado","Ir con el Adam y la Martina a jugar a bolos o algo así","Aprender malabares juntos donde queramos","Planear nuestro futuro, qué querríamos hacer o conseguir","Elegir 10 pelis que ninguno haya visto e ir tachándolas","Quedar en un sitio cómodo y dejar que surja lo que nos apetezca","Hacer experimentos caseros","Sentarnos en un banco a charlar sin prisa con comidita","Buscar el objeto más inútil pero gracioso por menos de 2 €","Crear un abecedario juntos","Ir a ver un paisaje","Ir a sacar al perro a un sitio bonito o lejos"];
+  var comodines = ["Comodín para ganar una discusión automáticamente", "Comodín para elegir tú la película o serie sin que yo pueda opinar", "Comodín para librarte de hacer algo que te dé mucha pereza (lo hago yo por ti)", "Comodín para cancelar cualquier salida porque hoy prefieres sofá y manta", "Comodín para una noche entera sin mirar el móvil, 100% atención para ti", "Comodín para elegir dónde vamos a cenar o a pasar la tarde sin debatirlo", "Comodín para pedirme un favor urgente y que vaya corriendo a hacerlo", "Comodín para que te haga un masage en la espanda", "Comodín para que te haga un masage en las piernas", "Comodín para que te haga un masage en los pies", "Comodín para que te lleve la mochila, el bolso o la chaqueta todo el rato", "Comodín para repetir una peli que ya hemos visto solo porque te apetece", "Comodín para pedir perdón rápido y borrón y cuenta nueva", "Comodín para elegir tú a qué jugamos", "Comodín para que te tape con la manta y te lo acerque todo al sofá", "Comodín para que te diga diez cosas que me encantan de ti en ese mismo momento sin repetir ninguna", "Comodín para que te cuente un chiste maloComodín para que te cuente un chiste malo", "Comodín para empezar el día con un mensaje súper largo diciéndote lo mucho que te quiero", "Comodín para que te ría todas las gracias del día", "Comodín para pedirme una llamada de esas nuestras de horas", "Comodín para que te dé un beso delante de quien sea", "Comodín para que te mire con cara de enamorado todo el día (bueno, esto ya lo hago siempre)", "Comodín para obligarme a ver un vídeo largo de TikTok que te guste", "Comodín para que te ayude a estudiar o algo que se te haga blola (ya lo hago ehh)", "Comodín para que te dé mi chaqueta aunque yo tenga frío", "Comodín para cambiar las reglas de cualquier juego a tu favor", "Comodín maestro: sirve para repetir cualquiera de los anteriores cuando quieras", "Comodín para que te prepare el sofá con mantas, cojines y todo lo que necesites sin moverte", "Comodín para que te ayude a elegir qué ponerte cuando no sepas qué ropa escoger", "Comodín para que te guarde el sitio donde sea, en el sofá, en un banco (por poner algo)", "Comodín para que te mande un audio largo contándote cualquier tontería para entretenerte", "Comodín para pedir tiempo muerto cuando estés agobiada y darnos un respiro", "Comodín para que te deje ganar en cualquier reto o apuesta que hagamos", "Comodín para que te pase los apuntes, te ayude a repasar o te haga algún favor de clase", "Comodín para que te lleve en brazos o a caballito un rato si te duelen los pies", "Comodín para que te dé un beso en la frente y te diga que todo va a salir bien", "Comodín para que te diga tres cosas que me encantan de ti en ese mismo momento", "Comodín para pedir un cambio de tema inmediato si algo te aburre o incomoda", "Comodín para que te ceda el enchufe o el cargador aunque me quede poca batería", "Comodín para elegir tú la musica o el vídeo que vemos mientras comemos", "Comodín para que te prepare algo caliente sin que te levantes del sitio", "Comodín para librarte de saludar o hablar con alguien si hoy no te apetece socializar", "Comodín para que te haga de almohada humana todo el rato que quieras", "Comodín para obligarme a probar una comida o bebida nueva que te guste a ti", "Comodín para que te lleve las bolsas o paquetes cuando salgamos a comprar algo", "Comodín para que te lleve las bolsas o paquetes cuando salgamos a comprar algo", "Comodín para que te lleve las bolsas o paquetes cuando salgamos a comprar algo", "Comodín para que te haga reír sí o sí cuando tengas cara de pocos amigos", "Comodín para que te preste mi gorra, mis gafas o cualquier cosa mía que te guste", "Comodín para que te haga una trenza, te peine o te acaricie el pelo un buen rato", "Comodín para que te guarde el último trozo de lo que estemos comiendo", "Comodín para que te deje ganar en el piedra, papel o tijera sin hacer trampas", "Comodín para que te mande un audio cantándote un trozo de nuestra canción", "Comodín para pedir un abrazo de esos que duran hasta que se te pase el agobio", "Comodín para inventarte una regla nueva hoy y que yo la tenga que cumplir sí o sí", "Comodín para no tener prisa por volver a casa", "Comodín para calentarte las manos o los pies con los míos cuando los tengas helados", "Comodín para que te rasque la espalda suavemente hasta que te relajes del todo", "Comodín para llevarte a caballito un buen tramo cuando estés cansada de caminar", "Comodín para que te acaricie el pelo y la cara mientras vemos una peli o serie", "Comodín para darte un masaje en los hombros y el cuello después de un día largo de clase", "Comodín para envolverte en una manta como un burrito y arroparte sin que te destapes", "Comodín para ir cogidos de la mano o del brazo durante todo el paseo sin soltarnos", "Comodín para que te apoyes en mi hombro o te tumbes encima de mí sin que me mueva ni un milímetro", "Comodín para atarte los cordones, abrocharte la chaqueta o colocarte bien la bufanda", "Comodín para hacerte cosquillas suaves en los brazos para que te entre sueño", "Comodín para darte un abrazo por la espalda por sorpresa cuando estés distraída", "Comodín para cargar con tu mochila pesada desde que sales del instituto hasta la puerta de tu casa", "Comodín para taparte del viento, el frío o el sol con mi chaqueta o poniéndome delante", "Comodín para darte un masaje en las manos dedo por dedo mientras estamos charlando", "Comodín para darte un beso en la frente o en la mejilla cada vez que me mires", "Comodín para quedarnos abrazados cinco minutos extra antes de despedirnos aunque tengamos prisa", "Comodín para levantarte en el aire cuando nos demos un abrazo de reencuentro", "Comodín para que te haga de respaldo humano cuando estemos sentados en un banco o en el suelo", "Comodín para darte la mano por debajo de la mesa cuando estemos con más gente"];
 
-  var comodines = ["Ganar una discusión automáticamente","Elegir tú la peli o serie sin que yo opine","Librarte de algo que te dé mucha pereza (lo hago yo)","Cancelar cualquier salida por sofá y manta","Una noche entera sin móvil, 100% atención para ti","Elegir dónde cenamos sin debatirlo","Pedirme un favor urgente y que vaya corriendo","Un masaje en la espalda","Un masaje en las piernas","Un masaje en los pies","Que te lleve la mochila, el bolso o la chaqueta todo el rato","Repetir una peli que ya hemos visto solo porque te apetece","Pedir perdón rápido y borrón y cuenta nueva","Elegir tú a qué jugamos","Que te tape con la manta y te acerque todo al sofá","Que te cuente un chiste malo","Empezar el día con un mensaje súper largo diciéndote lo mucho que te quiero","Que me ría todas tus gracias del día","Pedirme una llamada de las nuestras de horas","Que te dé un beso delante de quien sea","Que te mire con cara de enamorado todo el día (esto ya lo hago siempre)","Obligarme a ver un vídeo largo de TikTok que te guste","Que te ayude a estudiar o con algo que se te haga bola","Que te dé mi chaqueta aunque yo tenga frío","Cambiar las reglas de cualquier juego a tu favor","Comodín maestro: repetir cualquiera de los anteriores","Que te prepare el sofá con mantas y cojines sin que te muevas","Que te ayude a elegir qué ponerte","Que te guarde el sitio donde sea","Que te mande un audio largo contándote cualquier tontería","Pedir tiempo muerto cuando estés agobiada","Que te deje ganar en cualquier reto o apuesta","Que te pase los apuntes o te ayude a repasar","Que te lleve en brazos un rato si te duelen los pies","Un beso en la frente y un «todo va a salir bien»","Que te diga tres cosas que me encantan de ti ahora mismo","Cambio de tema inmediato si algo te aburre","Que te ceda el enchufe aunque me quede poca batería","Elegir tú la música mientras comemos","Que te prepare algo caliente sin que te levantes","Librarte de saludar a alguien si hoy no te apetece socializar","Que te haga de almohada humana todo el rato que quieras","Obligarme a probar una comida nueva que te guste a ti","Que te lleve las bolsas cuando salgamos de compras","Que te haga reír sí o sí cuando tengas cara de pocos amigos","Que te preste mi gorra o mis gafas","Que te haga una trenza o te acaricie el pelo un buen rato","Que te guarde el último trozo de lo que estemos comiendo","Que te mande un audio cantando un trozo de nuestra canción","Un abrazo de esos que duran hasta que se te pase el agobio","Inventarme una regla nueva hoy y que la cumplas sí o sí","No tener prisa por volver a casa"];
-
-  var vales = ["Vale por un masaje de espalda de 20 minutos sin poner excusas","Vale por rascarte la cabeza o la espalda hasta que te quedes dormida","Vale por una sesión infinita de abrazos y mimos cuando tengas un mal dia","Vale por una tarde entera haciendo exactamente los planes que tú digas","Vale por una noche de pelis con palomitas en casa","Vale por una escapada improvisada a la playa o a algún mirador","Vale por una sesión de besitos en el cuello (para que luego no digas que no me acuerdo)","Vale por un día entero de mimos sin separarnos ni un segundo","Vale por escribirte una carta a mano diciéndote todo lo que siento por ti","Vale por una cita sorpresa organizada al 100% por mí","Vale por ir a ver el amanecer o el atardecer juntos donde tú elijas","Vale por una tarde de juegos de mesa o videojuegos apostando prendas o retos","Vale por un paseo nocturno sin prisa hablando de la vida","Vale por si quieres ir de un pueblo a otro","Vale por enseñarte a hacer algo nuevo o aprenderlo juntos","Vale por una siesta juntos bien abrazados","Vale por un dibujo hecho por mí (aunque me dure el impulso dos días)","Vale por una tarde de manta, lluvia y maratón de pelis","Vale por ir a ver las luces o pasear por el centro de la ciudad","Vale por un deseo libre (pide lo que quieras y lo cumplo)","Vale por un abrazo de esos que te reinician el día","Vale por una excursión a un sitio nuevo al que no hayamos ido","Vale por una tarde de risas viendo vídeos tontos","Vale por ir a tu sitio favorito aunque esté lejos","Vale por una sorpresa pequeña en un día cualquiera sin motivo","Vale por traerte tus chuches o chocolate favorito por sorpresa","Vale por una bandeja de sushi para comer juntos","Vale por una noche de pizza casera hecha entre los dos","Vale por panquekas aunque no salgan azules como los tuyos","Vale por comprarte tu bebida favorita cuando tengas sed","Vale por un postre especial como los coulants o tartas de queso que nos gustan","Vale por una caja de bombones o galletas para ti sola","Vale por prepararte algo rico cuando estés cansada","Vale por hacer repostería juntos","Vale por probar juntos una receta de TikTok","Vale por comprarte algo que te haga ilusión aunque sea una tontería","Vale por una tarde de sofá, manta y ver tus vídeos favoritos de YouTube o TikTok juntos","Vale por una sesión de masajes en los hombros y el cuello mientras vemos una serie","Vale por ir a buscar el mejor sitio de postre de donde estemos e invitarte","Vale por una cena improvisada en un banco","Vale por escribirte diez razones nuevas por las que me encantas en notas escondidas","Vale por ir a ver las estrellas en el sitio mas comodo que quieras","Vale por acompañarte andando hasta la puerta de tu casa hablando sin prisa (cuando me recoja en la calle lejito de tu casita)","Vale por invitarte a unas patatas, un kebab o lo que nos apetezca","Vale por hacer un TikTok o un vídeo gracioso juntos (aunque a mí me dé vergüenza al principio)","Vale por pasar toda la tarde tumbados en la cama o el sofá viendo series sin hacer nada más","Vale por quedarnos hablando en un banco hasta que se haga de noche","Vale por invitarte a una merienda de gofres, crepes o helado en cualquier sitio"];
+  var vales = ["Vale por un masaje de espalda de 20 minutos sin poner excusas", "Vale por rascarte la cabeza o la espalda hasta que te quedes dormida", "Vale por una sesión infinita de abrazos y mimos cuando tengas un mal dia", "Vale por una tarde entera haciendo exactamente los planes que tú digas", "Vale por una noche de pelis con palomitas en casa", "Vale por una escapada improvisada a la playa o a algún mirador", "Vale por una sesión de besitos en el cuello (para que luego no digas que no me acuerdo)", "Vale por un día entero de mimos sin separarnos ni un segundo", "Vale por escribirte una carta a mano diciéndote todo lo que siento por ti", "Vale por una cita sorpresa organizada al 100% por mí", "Vale por ir a ver el amanecer o el atardecer juntos donde tú elijas", "Vale por una tarde de juegos de mesa o videojuegos apostando prendas o retos", "Vale por un paseo nocturno sin prisa hablando de la vida", "Vale por si quieres ir de un pueblo a otro", "Vale por enseñarte a hacer algo nuevo o aprenderlo juntos", "Vale por una siesta juntos bien abrazados", "Vale por darte una sudadera mia recién perfumada para que te la quedes toda la semana", "Vale por repetir desde cero la mejor cita que hemos tenido hasta ahora para volver a vivirla", "Vale por un dibujo hecho por mí (aunque me dure el impulso dos días)", "Vale por una tarde de manta, lluvia y maratón de pelis", "Vale por ir a ver las luces o pasear por el centro de la ciudad", "Vale por un deseo libre (pide lo que quieras y lo cumplo)", "Vale por un abrazo de esos que te reinician el día", "Vale por una excursión a un sitio nuevo al que no hayamos ido", "Vale por una tarde de risas viendo vídeos tontos", "Vale por ir a tu sitio favorito aunque esté lejos", "Vale por una sorpresa pequeña en un día cualquiera sin motivo", "Vale por traerte tus chuches o chocolate favorito por sorpresa", "Vale por una bandeja de sushi para comer juntos", "Vale por una noche de pizza casera hecha entre los dos", "Vale por panquekas aunque no salgan azules como los tuyos", "Vale por comprarte tu bebida favorita cuando tengas sed", "Vale por un postre especial como los coulants o tartas de queso que nos gustan", "Vale por una caja de bombones o galletas para ti sola", "Vale por prepararte algo rico cuando estés cansada", "Vale por hacer repostería juntos", "Vale por probar juntos una receta de TikTok", "Vale por comprarte algo que te haga ilusión aunque sea una tontería", "Vale por una tarde de sofá, manta y ver tus vídeos favoritos de YouTube o TikTok juntos", "Vale por una sesión de masajes en los hombros y el cuello mientras vemos una serie", "Vale por ir a buscar el mejor sitio de postre de donde estemos e invitarte", "Vale por una cena improvisada en un banco", "Vale por escribirte diez razones nuevas por las que me encantas en notas escondidas", "Vale por ir a ver las estrellas en el sitio mas comodo que quieras", "Vale por acompañarte andando hasta la puerta de tu casa hablando sin prisa (cuando me recoja en la calle lejito de tu casita)", "Vale por invitarte a unas patatas, un kebab o lo que nos apetezca", "Vale por unas fotos en un fotomaton", "Vale pero un te amo infinitamente infinito", "Vale por hacer un TikTok o un vídeo gracioso juntos (aunque a mí me dé vergüenza al principio)", "Vale por pasar toda la tarde tumbados en la cama o el sofá viendo series sin hacer nada más", "Vale por quedarnos hablando en un banco hasta que se haga de noche", "Vale por invitarte a una merienda de gofres, crepes o helado en cualquier sitio", "Vale por ir juntos a una tienda de chuches y que elijas tú toda la bolsa", "Vale por hacer una tarde de videojuegos jugando en equipo o picándonos a ver quién gana", "Vale por una sesión de masajes en la espalda y los hombros mientras vemos una peli", "Vale por comprarte ese detalle barato o tontería que viste en una tienda y te hizo gracia", "Vale por una tarde de lluvia mirando por la ventana abrazados debajo de una manta", "Vale por preparar juntos la cena o la merienda en casa", "Vale por una tarde de juegos de mesa o cartas apostando retos tontos", "Vale por una escapada improvisada en tren o bus a pasar la tarde a otro sitio (cuando tengas t-movilitat claro si no lo pago yo)", "Vale por un abrazo de esos largos en silencio cuando salgas agobiada de algún examen o mal día", "Vale por escribirte una carta o nota a mano para que la guardes en la funda del móvil", "Vale por una tarde de mimos infinitos sin mirar el móvil ni un segundo (excepto para mis papis)", "Vale por elegir tú qué hacemos todo el sábado o domingo de principio a fin", "Vale por pedir comida rápida cuando nos entre el hambre de repente", "Vale por cumplir un plan pendiente que llevemos tiempo diciendo de hacer juntos", "Vale por un \"sí a todo\" lo que me pidas durante una hora", "Vale por darte un masaje de espalda y cuello de media hora sin mirar el reloj ni quejarme ni una vez", "Vale por ir a buscarte por sorpresa con tu bebida o chuche o cositas asi favoritas", "Vale por hacer un \"día de intercambio\" tú eliges mi ropa y yo elijo la tuya para salir", "Vale por una sesión de fotos al atardecer donde yo hago de fotógrafo hasta que tengas diez que te encanten", "Vale por quedarnos en un banco escuchando un álbum entero de música de principio a fin", "Vale por prepararte una caja o bolsa con tus chuches, chocolates y bebidas favoritas sin que sea ninguna fecha especial", "Vale por ir a un mirador de noche a ver las luces de la ciudad abrazados", "Vale por hacer un reto de cocina a ciegas donde tú me vas dando las instrucciones y yo cocino"];
 
   function makeFinder(cfg){
-    var found = store(cfg.key + "_d");
-    var used = store(cfg.key + "_u");
+    var keyIdx = {};
+    cfg.items.forEach(function(t, i){ var k = norm(t); if(!(k in keyIdx)) keyIdx[k] = i; });
+    function load(sfx){
+      return store(cfg.key + sfx).map(function(k){ return keyIdx[k]; }).filter(function(i){ return i !== undefined; });
+    }
+    function save(sfx, arr){ store(cfg.key + sfx, arr.map(function(i){ return norm(cfg.items[i]); })); }
+    var found = load("_d");
+    var used = load("_u");
     var listEl = document.getElementById(cfg.listId);
     var metaEl = document.getElementById(cfg.metaId);
     var input = document.getElementById(cfg.inputId);
     var form = document.getElementById(cfg.formId);
     var msg = document.getElementById(cfg.msgId);
     var nodes = [];
+    var notes = {};
+    try{ notes = JSON.parse(localStorage.getItem(cfg.key + "_n") || "{}") || {}; }catch(e){ notes = {}; }
+    function saveNotes(){ try{ localStorage.setItem(cfg.key + "_n", JSON.stringify(notes)); }catch(e){} }
 
     function keyOf(s){
-      return norm(cfg.prefix ? s.replace(cfg.prefix, "") : s);
+      return loose(cfg.prefix ? s.replace(cfg.prefix, "") : s);
     }
     function paint(){
       if(found.length){
         metaEl.style.display = "block";
-        metaEl.textContent = found.length + " descubiertos · " + used.length + " " + cfg.word;
+        metaEl.textContent = found.length + " de " + cfg.items.length + " descubiertos" + (cfg.comments ? "" : " · " + used.length + " " + cfg.word);
       } else {
         metaEl.style.display = "none";
       }
@@ -476,15 +513,34 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
         used = used.filter(function(x){ return x !== i; });
         d.classList.remove(cfg.doneCls);
         if(d._btn) d._btn.textContent = "Canjear";
+        notify(cfg.label + " deshecho", cfg.items[i]);
         say("Deshecho: «" + cfg.items[i] + "»", "no");
       } else {
         used.push(i);
         d.classList.add(cfg.doneCls);
         if(d._btn) d._btn.textContent = "Canjeado ♥";
+        notify(cfg.label + " · " + cfg.verb.toLowerCase(), cfg.items[i]);
         say("¡" + cfg.verb + "! «" + cfg.items[i] + "» ✓", "ok");
       }
-      store(cfg.key + "_u", used);
+      save("_u", used);
       paint();
+    }
+
+    function removeItem(i){
+      found = found.filter(function(x){ return x !== i; });
+      used = used.filter(function(x){ return x !== i; });
+      save("_d", found); save("_u", used);
+      var d = nodes[i];
+      if(d.parentNode) d.parentNode.removeChild(d);
+      d.classList.remove(cfg.doneCls);
+      if(d._btn) d._btn.textContent = "Canjear";
+      notify(cfg.label + " quitado de la lista", cfg.items[i]);
+      say("Quitado de la lista: «" + cfg.items[i] + "»", "no");
+      paint();
+    }
+    function askRemove(i){
+      if(found.indexOf(i) === -1) return;
+      askPassword("Escribe la contraseña para quitar «" + cfg.items[i] + "» de la lista", function(){ removeItem(i); });
     }
 
     function toggleUse(i){
@@ -500,7 +556,7 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
       var d = document.createElement("div");
       d.className = cfg.cls;
       var p = document.createElement("p");
-      p.textContent = text;
+      p.textContent = cfg.display ? cfg.display(text) : text;
       d.appendChild(p);
       if(cfg.hasButton){
         var b = document.createElement("button");
@@ -512,9 +568,34 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
         });
         d.appendChild(b);
         d._btn = b;
-      } else {
+      } else if(!cfg.comments){
         d.addEventListener("click", function(){ toggleUse(i); });
       }
+      if(cfg.comments){
+        var ta = document.createElement("textarea");
+        ta.placeholder = "Añade tu comentario…";
+        ta.maxLength = 600;
+        ta.setAttribute("spellcheck","true");
+        var nk = norm(text);
+        ta.value = notes[nk] || "";
+        ta.addEventListener("input", function(){
+          if(ta.value.trim()) notes[nk] = ta.value; else delete notes[nk];
+          saveNotes();
+          clearTimeout(ta._t);
+          if(ta.value.trim()){
+            ta._t = setTimeout(function(){
+              notify(cfg.label + " · comentario", SEND_COMMENT_TEXT ? cfg.items[i] + "\n\n→ " + ta.value : "Ha escrito un comentario");
+            }, 2500);
+          }
+        });
+        d.appendChild(ta);
+      }
+      var rm = document.createElement("button");
+      rm.type = "button"; rm.className = "rm"; rm.textContent = "×";
+      rm.setAttribute("aria-label", "Quitar de la lista");
+      rm.title = "Quitar de la lista";
+      rm.addEventListener("click", function(ev){ ev.stopPropagation(); askRemove(i); });
+      d.appendChild(rm);
       nodes.push(d);
     });
 
@@ -542,6 +623,14 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
         var nt = keyOf(t);
         if(nt.indexOf(q) > -1 && nt.length < bestLen){ best = i; bestLen = nt.length; }
       });
+      if(best === -1 && q.length >= 6){
+        var maxErr = Math.floor(q.length * 0.2), bestD = 1e9;
+        cfg.items.forEach(function(t, i){
+          var nt = keyOf(t);
+          var d = approx(q, nt);
+          if(d <= maxErr && (d < bestD || (d === bestD && nt.length < bestLen))){ best = i; bestD = d; bestLen = nt.length; }
+        });
+      }
       if(best === -1){
         say("No coincide con nada. Prueba otra vez.", "no");
         input.classList.remove("shake"); void input.offsetWidth; input.classList.add("shake");
@@ -556,24 +645,31 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
         return;
       }
       found.push(best);
-      store(cfg.key + "_d", found);
+      save("_d", found);
       listEl.appendChild(nodes[best]);
       nodes[best].classList.add("flash");
       setTimeout(function(){ nodes[best].classList.remove("flash"); }, 1400);
+      notify(cfg.label + " descubierto (" + found.length + "/" + cfg.items.length + ")", cfg.items[best]);
       say("¡Coincide! «" + cfg.items[best] + "» ✓", "ok");
       input.value = "";
       paint();
     });
   }
 
-  makeFinder({items:plans, key:"aniv_p", listId:"planesList", metaId:"planesMeta", inputId:"planesInput", formId:"planesForm", msgId:"planesMsg", cls:"plan", doneCls:"done", word:"hechos", verb:"Hecho", hasButton:false});
-  makeFinder({items:comodines, key:"aniv_c", listId:"comodinesList", metaId:"comodinesMeta", inputId:"comodinesInput", formId:"comodinesForm", msgId:"comodinesMsg", cls:"comodin", doneCls:"used", word:"gastados", verb:"Gastado", hasButton:false});
-  makeFinder({items:vales, key:"aniv_v2", listId:"valesList", metaId:"valesMeta", inputId:"valesInput", formId:"valesForm", msgId:"valesMsg", cls:"vale", doneCls:"done", word:"canjeados", verb:"Canjeado", hasButton:true, prefix:/^\s*vale\s+por\s+/i});
+  function memPhrase(t){
+    if(/^(recuerdas|rescuerdas|te acuerdas)\b/i.test(t)) return "¿" + t.replace(/[\s.?¿]+$/,"") + "?";
+    return t;
+  }
+  makeFinder({label:"Razón", items:reasons, key:"aniv3_r", listId:"razonesList", metaId:"razonesMeta", inputId:"razonesInput", formId:"razonesForm", msgId:"razonesMsg", cls:"rsn", doneCls:"done", word:"", verb:"Coincide", hasButton:false, comments:true, prefix:/^\s*te\s+(quiero|amo)\s+por\s?que\s+/i, display:function(t){ return "Te quiero porque " + t + "."; }});
+  makeFinder({label:"Recuerdo", items:memories, key:"aniv3_m", listId:"recuerdosList", metaId:"recuerdosMeta", inputId:"recuerdosInput", formId:"recuerdosForm", msgId:"recuerdosMsg", cls:"rsn mem", doneCls:"done", word:"", verb:"Coincide", hasButton:false, comments:true, display:memPhrase, prefix:/^\s*(recuerdas|rescuerdas|te acuerdas)\s+(cuando\s+)?/i});
+  makeFinder({label:"Plan", items:plans, key:"aniv3_p", listId:"planesList", metaId:"planesMeta", inputId:"planesInput", formId:"planesForm", msgId:"planesMsg", cls:"plan", doneCls:"done", word:"hechos", verb:"Hecho", hasButton:false});
+  makeFinder({label:"Comodín", items:comodines, key:"aniv3_c", listId:"comodinesList", metaId:"comodinesMeta", inputId:"comodinesInput", formId:"comodinesForm", msgId:"comodinesMsg", cls:"comodin", doneCls:"used", word:"gastados", verb:"Gastado", hasButton:false});
+  makeFinder({label:"Vale", items:vales, key:"aniv3_v", listId:"valesList", metaId:"valesMeta", inputId:"valesInput", formId:"valesForm", msgId:"valesMsg", cls:"vale", doneCls:"done", word:"canjeados", verb:"Canjeado", hasButton:true, prefix:/^\s*vale\s+por\s+/i});
 
   var quiz = [
-    { q:"¿Cuándo fue nuestro primer beso?", opts:["24 de octubre de 2025","14 de diciembre de 2025","1 de enero de 2026"], correct:0 },
+    { q:"¿Cuándo fue nuestro primer beso?", opts:["14 de diciembre de 2025","24 de octubre de 2025","1 de enero de 2026"], correct:1 },
     { q:"¿Qué día empezamos oficialmente?", opts:["24 de octubre de 2025","14 de diciembre de 2025","14 de diciembre de 2026"], correct:1 },
-    { q:"¿Cuándo cumplimos nuestro primer aniversario?", opts:["14 de diciembre de 2026","24 de octubre de 2026","14 de diciembre de 2027"], correct:0 }
+    { q:"¿Cuándo cumplimos nuestro primer aniversario?", opts:["24 de octubre de 2026","14 de diciembre de 2027","14 de diciembre de 2026"], correct:2 }
   ];
   var qi = 0, score = 0;
   var box = document.getElementById("quizBox");
@@ -615,6 +711,7 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
       : score === 2 ? "2 de 3… casi perfecto. Lo importante te lo sabes."
       : score === 1 ? "1 de 3. Tranqui, para eso está esta página: para recordarlo juntos."
       : "0 de 3… ¡pero qué suerte tengo de que seas tú igual!";
+    notify("Quiz terminado", score + "/3");
     box.innerHTML = "";
     var p = document.createElement("p"); p.className = "q-text"; p.textContent = "Resultado: " + score + "/3";
     var m = document.createElement("p"); m.className = "tl-text"; m.textContent = msg;
@@ -626,6 +723,7 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
     box.appendChild(again);
   }
   renderQ();
+  notify("Ha abierto la página");
 
   var overlay = document.getElementById("overlay");
   function rainHearts(n){
@@ -641,7 +739,7 @@ h2{font-family:"Fraunces",serif;font-weight:600;font-size:1.32rem;margin:0 0 6px
       (function(node){ setTimeout(function(){ node.remove(); }, 5000); })(h);
     }
   }
-  function openLetter(){ overlay.classList.add("open"); overlay.setAttribute("aria-hidden","false"); rainHearts(55); }
+  function openLetter(){ notify("Ha abierto la carta"); overlay.classList.add("open"); overlay.setAttribute("aria-hidden","false"); rainHearts(55); }
   function closeLetter(){ overlay.classList.remove("open"); overlay.setAttribute("aria-hidden","true"); }
   document.getElementById("openLetter").addEventListener("click", openLetter);
   document.getElementById("closeLetter").addEventListener("click", closeLetter);
